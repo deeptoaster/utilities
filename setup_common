@@ -24,6 +24,7 @@ ln -fs $(pwd)/config/face ~/.face
 ln -fs $(pwd)/config/gitignore ~/.gitignore
 ln -fs $(pwd)/config/latexindent.yaml ~/latexindent.yaml
 ln -fs $(pwd)/config/pam_environment ~/.pam_environment
+ln -fs $(pwd)/config/prettierrc ~/.prettierrc
 ln -fs $(pwd)/config/pyrightconfig.json ~/pyrightconfig.json
 mkdir -p ~/.claude/skills
 ln -fs $(pwd)/claude/CLAUDE.md ~/.claude/CLAUDE.md

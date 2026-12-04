@@ -32,15 +32,29 @@
 - Function and recipe names should start with a verb.
 - Prefer `*_count`, `*_max`, and `*_min` over `num_*`, `max_*`, and `min_*`.
 
+## Comments and documentation
+
+- Avoid comments unless the code is extremely non-obvious; prefer
+  self-documenting code and clear naming instead.
+- Docstrings, where present, should contain a one-line summary, followed by
+  one-line descriptions of each parameter and, if applicable, the return value.
+- Python docstrings should follow the Google style guide and other docstrings
+  should follow JavaDoc style, unless the project indicates otherwise.
+- Multi-line docstrings should start with a newline.
+- Comments and docstring descriptions should use Markdown formatting, such as
+  for code snippets and emphasis where needed.
+
 ## Best practices
 
 - Start small and simple, minimizing complexity and external dependencies until
   necessary.
 - Avoid unnecessary configurability; prefer sensible defaults.
-- Avoid comments unless the code is extremely non-obvious; prefer
-  self-documenting code and clear naming instead.
 - Avoid non-ASCII characters in source code and other text files.
 - Types in function signatures should be annotated wherever possible.
+- Function arguments should be either all in the same line as the enclosing
+  parentheses, if they fit, or each on a separate line, if they do not. (If an
+  autoformatter violates this rule, a trailing comma may help force separate
+  lines.)
 - If a library does not include type stubs we need, look for popular, well-
   maintained packages that provide type stubs for it; avoid generating our own.
 - Unless there is a more obvious ordering, things should be ordered
