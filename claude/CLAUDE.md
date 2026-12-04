@@ -39,8 +39,11 @@
 - Avoid unnecessary configurability; prefer sensible defaults.
 - Avoid comments unless the code is extremely non-obvious; prefer
   self-documenting code and clear naming instead.
+- Avoid non-ASCII characters in source code and other text files.
 - Types in function signatures should be annotated wherever possible.
 - If a library does not include type stubs we need, look for popular, well-
   maintained packages that provide type stubs for it; avoid generating our own.
 - Unless there is a more obvious ordering, things should be ordered
   alphabetically.
+- Unless the project indicates otherwise, files should be autoformatted after
+  editing, using the tools listed in `g:ale_fixers` in ~/.vimrc.
