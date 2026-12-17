@@ -44,19 +44,35 @@
 - Comments and docstring descriptions should use Markdown formatting, such as
   for code snippets and emphasis where needed.
 
+## Python imports
+
+- If a library does not include type stubs we need, look for popular, well-
+  maintained packages that provide type stubs for it; avoid generating our own.
+- Python classes starting with a capital letter should be imported directly and
+  referred to by their top-level name, even if an ancestor module is already
+  imported, whether under an alias or not.
+
 ## Best practices
 
 - Start small and simple, minimizing complexity and external dependencies until
   necessary.
 - Avoid unnecessary configurability; prefer sensible defaults.
-- Avoid non-ASCII characters in source code and other text files.
 - Types in function signatures should be annotated wherever possible.
-- Function arguments should be either all in the same line as the enclosing
-  parentheses, if they fit, or each on a separate line, if they do not. (If an
-  autoformatter violates this rule, a trailing comma may help force separate
-  lines.)
-- If a library does not include type stubs we need, look for popular, well-
-  maintained packages that provide type stubs for it; avoid generating our own.
+- Prefer fixing type errors properly over using `typing.cast`, and avoid
+  annotating types as `Any` unless absolutely necessary.
+- Write functions with no more than one `return` statement unless multiple
+  returns are obviously cleaner.
+- When calling functions, pass arguments by keyword only if the argument is
+  keyword-only, has a default value, or is a boolean flag; otherwise, prefer
+  passing by position.
+
+## Formatting
+
+- Avoid non-ASCII characters in source code and other text files.
+- Function arguments and tuple elements should be either all in the same line
+  as the enclosing parentheses, if they fit, or each on a separate line, if
+  they do not. (If an autoformatter violates this rule, a trailing comma may
+  help force separate lines.)
 - In general, constructors, initializers, and destructors precede static
   methods, which precede class methods, which precede instance methods, which
   precede properties. Within each group, public elements precede protected
