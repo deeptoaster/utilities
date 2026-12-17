@@ -10,6 +10,7 @@ sudo apt install apache2 black doxygen git-ftp inotify-tools npm pandoc php php-
 sudo npm install -g n
 sudo a2enmod rewrite
 sudo a2enmod vhost_alias
+sudo ln -fs $(pwd)/config/90-swappiness.conf /etc/sysctl.d/90-swappiness.conf
 sudo ln -fs $(pwd)/config/vhosts.conf /etc/apache2/conf-available/vhosts.conf
 sudo a2enconf vhosts
 sudo sed -Ei'' -e 's/^(display_errors|short_open_tag) = Off$/\1 = On/' /etc/php/*/*/php.ini
